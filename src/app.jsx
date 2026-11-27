@@ -1,5 +1,5 @@
-import NextLevelBarber from "./nextlevelbarber.jsx";
+import TouchOfStyle from "./touchofstyle.jsx";
 
 export default function App() {
-  return <NextLevelBarber />;
+  return <TouchOfStyle />;
 }
