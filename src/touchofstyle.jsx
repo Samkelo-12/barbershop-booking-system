@@ -1378,25 +1378,6 @@ export default function BladeAndCoBooking() {
                       className="w-full h-72 sm:h-96"
                       variant="shop"
                     />
-                    <div className="p-4 sm:p-5 flex items-center justify-between gap-3">
-                      <div>
-                        <p className="text-xs font-extrabold uppercase tracking-wider text-yellow-400">
-                          Signature Experience
-                        </p>
-                        <p className="text-sm font-bold mt-0.5">
-                          Hot Towel • Straight Razor • Espresso Bar
-                        </p>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          startBookingFromStorefront({ serviceId: 'full-cut-beard' })
-                        }
-                        className="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-yellow-400/15 text-yellow-400 border border-yellow-400/40 hover:bg-yellow-400 hover:text-zinc-950 transition-colors shrink-0"
-                      >
-                        Book VIP (R210)
-                      </button>
-                    </div>
                   </div>
                 </div>
               </div>
